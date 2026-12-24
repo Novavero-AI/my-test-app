@@ -1,0 +1,9 @@
+[package]
+name = "hello-windows"
+version = "0.1.0"
+edition = "2024"
+description = "Northern lights in a window, to try a Rust build on Windows with"
+license = "MIT"
+
+[dependencies]
+minifb = { version = "0.29.1", default-features = false }
